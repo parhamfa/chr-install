@@ -74,6 +74,11 @@ var testedVersions = map[string]testedRelease{
 		UEFI:              true,
 		UEFIArchiveSHA256: "fc690ac62f0244586baafeb6fc886f277a371ec31b6e7cccb61d237e848cdb6e",
 	},
+	"7.24.8": {
+		BIOS:              true,
+		UEFI:              true,
+		UEFIArchiveSHA256: "8e3592e2eeed76ae3133aa1105bf087c55527f65b464b00f739652c443f04752",
+	},
 }
 
 type Client struct {
